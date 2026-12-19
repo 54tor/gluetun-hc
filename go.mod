@@ -3,7 +3,7 @@ module gluetun-hc
 go 1.27.3
 
 require (
-	github.com/autobrr/go-qbittorrent v1.19.0
+	github.com/autobrr/go-qbittorrent v1.20.0
 	github.com/containerd/errdefs v1.0.0
 	github.com/hekmon/transmissionrpc/v3 v3.1.0
 	github.com/moby/moby/api v1.57.0
@@ -11,7 +11,7 @@ require (
 )
 
 require (
-	github.com/Masterminds/semver v1.5.0 // indirect
+	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/Microsoft/go-winio v0.6.4 // indirect
 	github.com/avast/retry-go v3.0.0+incompatible // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
